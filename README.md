@@ -11,6 +11,12 @@
 - **[The Space Predator Tournament](https://github.com/VladNinjaEMP/space-predator-tournament)**
   - 3D space arcade game built with **Unity** and **C#**, featuring 10 levels, free-flight planetary stages, custom atmospheres, a minimap, cargo preview, and a return mission to Earth.
 
+Mobile Development Project (Work in Progress)
+
+• GymTracker (Private Repository)
+	• Personal Android app built in Java with Android Studio and local SQLite storage for tracking gym and everyday bodyweight exercises.
+	• Currently in active development — includes an interactive muscle anatomy layout, exercise screens, workout history, and local account screens.
+
 Aspiring **DevSecOps & Infrastructure Engineer** passionate about Linux administration, configuration management, network security, container hardening, Infrastructure as Code, secret scanning, cryptography, and automated CI/CD pipelines.
 
 ### 🛠️ Tech Stack & Security Tools
