@@ -1,5 +1,16 @@
 # Hi there, I'm Vlad 👋
 
+### Education & Background
+- **Software Engineering Track (10 units Computer Science)** and **Scientific Track (5 units Physics)**, alongside **5 units Mathematics** and **5 units English**.
+
+### Additional Languages, Tools & Creative Stack
+- **Programming & Databases:** Strong command of **C#**, foundational experience with **Python** and **Java**, and high-school project experience with **Android Studio** and **Microsoft Access**.
+- **Game Dev, 3D & Digital Art:** Independent hands-on work with **Unity**, **Blender**, **Krita**, and related creative tools.
+
+### Game Development Project
+- **[The Space Predator Tournament](https://github.com/VladNinjaEMP/space-predator-tournament)**
+  - 3D space arcade game built with **Unity** and **C#**, featuring 10 levels, free-flight planetary stages, custom atmospheres, a minimap, cargo preview, and a return mission to Earth.
+
 Aspiring **DevSecOps & Infrastructure Engineer** passionate about Linux administration, configuration management, network security, container hardening, Infrastructure as Code, secret scanning, cryptography, and automated CI/CD pipelines.
 
 ### 🛠️ Tech Stack & Security Tools
