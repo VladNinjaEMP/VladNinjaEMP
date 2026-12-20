@@ -17,6 +17,8 @@ Mobile Development Project (Work in Progress)
 	• Personal Android app built in Java with Android Studio and local SQLite storage for tracking gym and everyday bodyweight exercises.
 	• Currently in active development — includes an interactive muscle anatomy layout, exercise screens, workout history, and local account screens.
 
+• Restaurant Management — Microsoft Access database project for managing restaurant customers, employees, menu, orders, and payments.
+
 Aspiring **DevSecOps & Infrastructure Engineer** passionate about Linux administration, configuration management, network security, container hardening, Infrastructure as Code, secret scanning, cryptography, and automated CI/CD pipelines.
 
 ### 🛠️ Tech Stack & Security Tools
