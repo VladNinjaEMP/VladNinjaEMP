@@ -1,11 +1,15 @@
 # Hi there, I'm Vlad 👋
 
-### Education & Background
-- **Software Engineering Track (10 units Computer Science)** and **Scientific Track (5 units Physics)**, alongside **5 units Mathematics** and **5 units English**.
+Education & Background
 
-### Additional Languages, Tools & Creative Stack
-- **Programming & Databases:** Strong command of **C#**, foundational experience with **Python** and **Java**, and high-school project experience with **Android Studio** and **Microsoft Access**.
-- **Game Dev, 3D & Digital Art:** Independent hands-on work with **Unity**, **Blender**, **Krita**, and related creative tools.
+• Software Engineering Track (10 units Computer Science) and Scientific Track (5 units Physics), alongside 5 units Mathematics and 5 units English.
+
+Additional Languages, Tools & Creative Stack
+
+• Programming & Databases: Strong command of C#, foundational experience with Python and Java, and high-school project experience with Android Studio and Microsoft Access.
+• Web Development: Basic website building with HTML and CSS.
+• Game Dev, 3D & Digital Art: Independent hands-on work with Unity, Blender, Krita, and related creative tools.
+• Ongoing Learning: Familiar with additional tools and technologies, and currently learning more.
 
 ### Game Development Project
 - **[The Space Predator Tournament](https://github.com/VladNinjaEMP/space-predator-tournament)**
